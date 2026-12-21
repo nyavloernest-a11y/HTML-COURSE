@@ -1,10 +1,9 @@
 
 #top{ font-size: 59px;
     border:  solid rgb(253, 236, 0);
-    padding: 80px;
+    padding: 50px;
     background-color: rgb(3, 231, 247);
     max-width: 100%;
-    text-overflow: hidden;
     white-space: normal;
 
 }
