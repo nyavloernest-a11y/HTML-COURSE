@@ -1,7 +1,7 @@
 
 #top{ font-size: 60px;
     border:  solid rgb(253, 236, 0);
-    padding: 80px;
+    padding: 40px;
     background-color: rgb(3, 231, 247);
     max-width: 100%;
     white-space: normal;
@@ -26,7 +26,7 @@ input{
 
 .para-1{ 
     border:5px solid rgb(239, 122, 76);
-    padding: 40px ;
+    padding: 60px; ;
     margin:20px ;
     max-width: 1200px;
     background-color: lightsalmon;
@@ -35,7 +35,7 @@ input{
 .para-0{
     border: 5px solid orange ;
     margin: 20px;
-    padding:40px ;
+    padding:20px ;
     max-width: 100%;
     background-color: lightsalmon;
     font-size: 27px;
