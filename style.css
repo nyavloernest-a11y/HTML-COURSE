@@ -36,6 +36,7 @@ input{
     background-color: lightsalmon;
     font-size: 27px;
     text-align: left;
+    overflow: hidden;
 }
 
 
