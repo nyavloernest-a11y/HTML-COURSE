@@ -1,12 +1,13 @@
 
-#top{ font-size: 60px;
+#top{ font-size: clamp(1.4rem, 6vw, 4rem);/*minimum size, scales with viewport width, maximum size*/
     border:  solid rgb(253, 236, 0);
-    padding: 60px;
+    padding: 20px;
     background-color: rgb(3, 231, 247);
     max-width: 100%;
     white-space: normal;
     text-align: left;
-
+    box-sizing: border-box;
+    
 }
 
 
@@ -113,7 +114,7 @@ nav{
 }
 #PNG{
     size-adjust: 20px;
-    width: ;
+    box-sizing: border-box;
     height: auto;
     max-width:100%;
 }
