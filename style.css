@@ -61,10 +61,11 @@ input{
 }
 
 #PC{ 
-    text-align: center;
-    padding: 20px;
-    margin: 30px;
-    border: 3px solid black;
+    padding: 0px;
+    margin: 0px;
+    max-width: 100%;
+    box-sizing: border-box;
+    white-space:normal;
 }
 #pp{
     width: 100%;
@@ -74,7 +75,7 @@ input{
 .para-2{ background-color: lightsalmon;
     border: 5px solid rgb(239, 122, 76);
     padding: 40px;
-    margin: 20px;
+    margin: 0px;
     max-width: 1200px;
 
 }
