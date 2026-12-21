@@ -32,9 +32,10 @@ input{
     border: 5px solid orange ;
     margin: 20px;
     padding:40px ;
-    max-width: 1200;
+    max-width: 100%;
     background-color: lightsalmon;
     font-size: 27px;
+    text-align: left;
 }
 
 
