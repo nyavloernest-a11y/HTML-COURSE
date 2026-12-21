@@ -1,11 +1,11 @@
 
 #top{ font-size: clamp(1.4rem, 6vw, 4rem);/*minimum size, scales with viewport width, maximum size*/
     border:  solid rgb(253, 236, 0);
-    padding: 0;
+    padding: 0px;
     background-color: rgb(3, 231, 247);
     max-width: 100%;
     white-space: normal;
-    text-align: left;
+    text-align: center;
     box-sizing: border-box;
     
 }
