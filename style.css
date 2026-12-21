@@ -1,7 +1,9 @@
-#top{ font-size: 65px;
+#top{ font-size: 60px;
     border:  solid rgb(253, 236, 0);
     background-color: rgb(3, 231, 247);
-    max-width: 1200px;
+    max-width: 100%;
+    text-overflow: hidden;
+    white-space: normal;
 }
 
 
